@@ -17,7 +17,7 @@ Zero dependências · 100% estático · Configuração via arquivo único
 
 NordeSite é um template de vitrine digital pensado para artesãos, produtores e pequenos comerciantes que precisam de presença online sem custo de desenvolvimento contínuo. Um único arquivo de configuração define toda a identidade do negócio — nome, cores, produtos, redes sociais e WhatsApp.
 
-**Demonstração:** [Cerâmicas do Seu José](https://nadsoncruzsilva.github.io/NordeSite/) *(substitua pelo link real)*
+**Demonstração:** [Cerâmicas do Seu José](https://nadsoncruzsilva.github.io/NordeSite/)
 
 ---
 
