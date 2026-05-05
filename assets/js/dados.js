@@ -24,7 +24,7 @@ const configuracao = {
         sobre: {
             titulo: "Feito à mão com alma nordestina",
             texto: "Sou José dos Santos, nascido e criado no coração do Recôncavo Baiano. Aprendi a amassar o barro e rodar o torno com o meu pai, que aprendeu com o meu avô. Há mais de 40 anos, transformo a terra da nossa região em panelas, potes e vasos que levam a cultura da Bahia para a casa das pessoas.\n\nDurante muito tempo, minhas vendas dependiam apenas da feira da cidade e de quem passava pela estrada. Hoje, com o apoio da rede NordeSite, a minha olaria está na internet. Cada peça que você vê aqui é feita com calma, suor e muito orgulho da nossa tradição. Compre do pequeno artesão e ajude a manter nossa cultura viva.",
-            imagem: "com_base_nesse_negócio__🏺_202605021152.jpeg"
+            imagem: "assets/img/com_base_nesse_negócio__🏺_202605021152.jpeg"
         },
         diferenciais: [
             { icone: "heart", titulo: "Feito à Mão", texto: "Produtos 100% artesanais, moldados no torno." },
@@ -46,7 +46,7 @@ const configuracao = {
             categoria: "Utilitários",
             preco: 85.00,
             descricao: "Panela tradicional, curada e pronta para uso. Ideal para moquecas e ensopados, mantendo a comida quente por muito mais tempo.",
-            imagem: "Cerâmicas_do_Seu_José_products_202605021152 (1).jpeg"
+            imagem: "assets/img/Cerâmicas_do_Seu_José_products_202605021152 (1).jpeg"
         },
         {
             id: 2,
@@ -54,7 +54,7 @@ const configuracao = {
             categoria: "Utilitários",
             preco: 45.00,
             descricao: "Mantém a água sempre fresca. Acompanha o pratinho de base. Design rústico que decora a sua cozinha ou mesa de cabeceira.",
-            imagem: "Cerâmicas_do_Seu_José_products_202605021152 (2).jpeg"
+            imagem: "assets/img/Cerâmicas_do_Seu_José_products_202605021152 (2).jpeg"
         },
         {
             id: 3,
@@ -62,7 +62,7 @@ const configuracao = {
             categoria: "Decoração",
             preco: 120.00,
             descricao: "Peça decorativa de 60cm de altura com grafismos desenhados à mão. Perfeito para salas de estar e varandas.",
-            imagem: "Cerâmicas_do_Seu_José_products_202605021152 (3).jpeg"
+            imagem: "assets/img/Cerâmicas_do_Seu_José_products_202605021152 (3).jpeg"
         },
         {
             id: 4,
@@ -70,7 +70,7 @@ const configuracao = {
             categoria: "Kits",
             preco: 60.00,
             descricao: "Kit de tigelas pequenas, perfeitas para servir caldos, feijoadas ou petiscos. Resistentes e charmosas.",
-            imagem: "Cerâmicas_do_Seu_José_products_202605021152.jpeg"
+            imagem: "assets/img/Cerâmicas_do_Seu_José_products_202605021152.jpeg"
         },
         {
             id: 5,
@@ -78,12 +78,12 @@ const configuracao = {
             categoria: "Utilitários",
             preco: 150.00,
             descricao: "O clássico brasileiro. Água naturalmente fresca e filtrada. Acompanha duas velas e torneira.",
-            imagem: "Cerâmicas_do_Seu_José_products_202605021153.jpeg"
+            imagem: "assets/img/Cerâmicas_do_Seu_José_products_202605021153.jpeg"
         }
     ],
     galeria: [
-        "Cerâmicas_do_Seu_José_products_202605021153 (1).jpeg",
-        "com_base_nesse_negócio__🏺_202605021152.jpeg",
-        "Cerâmicas_do_Seu_José_products_202605021152 (1).jpeg"
+        "assets/img/Cerâmicas_do_Seu_José_products_202605021153 (1).jpeg",
+        "assets/img/com_base_nesse_negócio__🏺_202605021152.jpeg",
+        "assets/img/Cerâmicas_do_Seu_José_products_202605021152 (1).jpeg"
     ]
 };
