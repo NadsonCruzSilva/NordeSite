@@ -1,0 +1,7 @@
+id,nome,categoria,preco,descricao,imagem_url,disponivel,destaque
+1,Panela de Barro para Moqueca (Média),Utilitários,85.00,"Panela tradicional, curada e pronta para uso. Ideal para moquecas e ensopados, mantendo a comida quente por muito mais tempo.",https://drive.google.com/uc?id=SEU_ID_AQUI,sim,sim
+2,Moringa de Barro com Prato,Utilitários,45.00,"Mantém a água sempre fresca. Acompanha o pratinho de base. Design rústico que decora a sua cozinha ou mesa de cabeceira.",https://drive.google.com/uc?id=SEU_ID_AQUI,sim,não
+3,Vaso Decorativo Maragogipe (Grande),Decoração,120.00,"Peça decorativa de 60cm de altura com grafismos desenhados à mão. Perfeito para salas de estar e varandas.",https://drive.google.com/uc?id=SEU_ID_AQUI,sim,sim
+4,Cumbucas para Caldo (Kit com 4 unidades),Kits,60.00,"Kit de tigelas pequenas, perfeitas para servir caldos, feijoadas ou petiscos. Resistentes e charmosas.",https://drive.google.com/uc?id=SEU_ID_AQUI,sim,não
+5,Filtro de Barro Artesanal (8 Litros),Utilitários,150.00,"O clássico brasileiro. Água naturalmente fresca e filtrada. Acompanha duas velas e torneira.",https://drive.google.com/uc?id=SEU_ID_AQUI,sim,não
+6,EXEMPLO - Tigela Decorativa Pequena,Decoração,35.00,"Exemplo de produto novo. Apague esta linha ou edite com seus dados reais.",https://drive.google.com/uc?id=SEU_ID_AQUI,não,não
